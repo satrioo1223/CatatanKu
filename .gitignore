@@ -1,0 +1,25 @@
+# ===== Gradle =====
+.gradle/
+build/
+
+# ===== Konfigurasi lokal (berisi path SDK, JANGAN diunggah) =====
+local.properties
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== Keystore & file rahasia (JANGAN diunggah) =====
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.env
+*.token
+
+# ===== Sistem operasi =====
+.DS_Store
+Thumbs.db

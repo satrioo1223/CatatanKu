@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Lingkaran latar biru muda -->
+    <path
+        android:fillColor="#E3EDFF"
+        android:pathData="M60,6 C89.8,6 114,30.2 114,60 C114,89.8 89.8,114 60,114 C30.2,114 6,89.8 6,60 C6,30.2 30.2,6 60,6 Z" />
+
+    <!-- Kertas catatan putih bergaris tepi biru -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2563EB"
+        android:strokeWidth="3"
+        android:pathData="M42,30 L78,30 C81.3,30 84,32.7 84,36 L84,84 C84,87.3 81.3,90 78,90 L42,90 C38.7,90 36,87.3 36,84 L36,36 C36,32.7 38.7,30 42,30 Z" />
+
+    <!-- Baris-baris teks -->
+    <path
+        android:fillColor="#93B4F5"
+        android:pathData="M46,48 L74,48 L74,53 L46,53 Z" />
+    <path
+        android:fillColor="#93B4F5"
+        android:pathData="M46,60 L74,60 L74,65 L46,65 Z" />
+    <path
+        android:fillColor="#93B4F5"
+        android:pathData="M46,72 L64,72 L64,77 L46,77 Z" />
+
+    <!-- Pensil miring di sisi kanan -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M90,46 L96,52 L76,72 L70,66 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M90,46 L96,52 L101,47 L95,41 Z" />
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M70,66 L76,72 L66,80 Z" />
+</vector>

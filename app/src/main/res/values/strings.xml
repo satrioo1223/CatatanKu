@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CatatanKu</string>
+    <string name="judul_daftar">CatatanKu</string>
+    <string name="subjudul_daftar">Simpan ide &amp; catatanmu</string>
+    <string name="tambah_catatan">Tambah Catatan</string>
+    <string name="edit_catatan">Edit Catatan</string>
+    <string name="simpan">Simpan</string>
+    <string name="belum_ada_catatan">Belum ada catatan.\nTekan tombol + untuk menambah catatan pertama.</string>
+    <string name="belum_ada_judul">Belum ada catatan</string>
+    <string name="belum_ada_petunjuk">Ketuk tombol + untuk membuat catatan baru</string>
+    <string name="petunjuk_hapus">Tahan lama sebuah catatan untuk menghapusnya</string>
+</resources>
